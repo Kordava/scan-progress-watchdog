@@ -1,0 +1,11 @@
+{
+  "now": 60,
+  "heartbeat_max_age": 10,
+  "stall_after": 30,
+  "events": [
+    {"type": "start", "at": 0, "job": "archive-17"},
+    {"type": "page", "at": 30, "page": 12},
+    {"type": "heartbeat", "at": 55},
+    {"type": "page", "at": 59, "page": 12}
+  ]
+}
